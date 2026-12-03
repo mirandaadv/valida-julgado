@@ -1,5 +1,3 @@
-![Ícone do Valida Julgado](assets/icone.png)
-
 # Valida Julgado
 
 **Confere citações de julgados brasileiros antes de o advogado usá-las.**
@@ -7,8 +5,6 @@
 > **Revisão obrigatória.** O plugin não dá orientação jurídica nem decide o que citar. Um
 > profissional qualificado precisa revisar o resultado, e quem receber a orientação precisa
 > ser informado de que houve uso de IA.
-
-![Animação do fluxo: número citado, dígito verificador, íntegra da decisão, comparação e ficha com status](assets/fluxo.gif)
 
 ## Em resumo
 

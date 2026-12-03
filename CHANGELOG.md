@@ -1,9 +1,16 @@
 # Histórico de versões
 
+## 0.1.3 — 03/12/2026
+
+- Retiradas todas as imagens do repositório (ícone, animação do fluxo e ícone da
+  listagem) e as referências a elas no README e no manifesto. O plugin passa a ter
+  só arquivos de texto.
+- Sem mudança nas instruções da skill.
+
 ## 0.1.2 — 03/12/2026
 
-- Retirado o diagrama de decisão dos status (`assets/status.png`) e a referência a ele
-  no README; a tabela de status já traz a mesma informação.
+- Retirado o diagrama de decisão dos status e a referência a ele no README; a tabela
+  de status já traz a mesma informação.
 - Sem mudança nas instruções da skill.
 
 ## 0.1.1 — 07/11/2026

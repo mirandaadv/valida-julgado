@@ -1,7 +1,7 @@
 {
   "name": "valida-julgado",
   "displayName": "Valida Julgado",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Confere citações de julgados brasileiros: dígito verificador do número CNJ, leitura da íntegra e ficha com o status de cada decisão, para revisão por advogado.",
   "author": {
     "name": "Marcos Eduardo Miranda e Eduardo Miranda Sociedade de Advogados",
@@ -10,7 +10,6 @@
   "homepage": "https://github.com/mirandaadv/valida-julgado",
   "repository": "https://github.com/mirandaadv/valida-julgado",
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/mirandaadv/valida-julgado#readme",
   "supportUrl": "https://github.com/mirandaadv/valida-julgado#suporte-e-seguran%C3%A7a",
   "privacyPolicyUrl": "https://github.com/mirandaadv/valida-julgado/blob/main/PRIVACY.md",
