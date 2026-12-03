@@ -67,8 +67,6 @@ Dados fictícios, da pasta `examples/`:
 
 ## Como cada status é definido
 
-![Diagrama de decisão: dígito verificador, existência da íntegra, comparação com a citação e origem oficial levam a cada um dos seis status](assets/status.png)
-
 | Status | Significado |
 |---|---|
 | `CONFIRMADO NA ÍNTEGRA` | Íntegra lida, de origem oficial identificada, e a citação confere |

@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.1.2 — 03/12/2026
+
+- Retirado o diagrama de decisão dos status (`assets/status.png`) e a referência a ele
+  no README; a tabela de status já traz a mesma informação.
+- Sem mudança nas instruções da skill.
+
 ## 0.1.1 — 07/11/2026
 
 - Apresentação do repositório: README reorganizado, com ícone, animação do fluxo,
